@@ -6,7 +6,7 @@ toolchain go1.27.3
 
 require (
 	github.com/miekg/dns v1.1.74
-	github.com/oschwald/maxminddb-golang/v2 v2.10.0
+	github.com/oschwald/maxminddb-golang/v2 v2.10.1
 )
 
 require (
